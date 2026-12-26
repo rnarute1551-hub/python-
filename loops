@@ -1,4 +1,10 @@
-explain 1
+example 1
 n=int(input("enter a number: "))
 for i in range(1,11): 
     print(f"{n} X {i} = {n*i}")
+
+ example 2   
+ l = ["rohit", "laxman", "sachin", "rahul"]
+for name in l:
+    if name.startswith("r") :
+        print(name)
