@@ -1,3 +1,4 @@
+example 1
 def avg():
     a = int(input("Enter a number: "))
     b = int(input("Enter a number: "))
@@ -9,3 +10,13 @@ def avg():
 avg()
 avg()
 avg()
+
+example 2
+def goodday(name, ending): 
+    print("goodday " + name)
+    print(ending)
+
+goodday("rohit","thank you")    
+goodday("sachin","thank you")
+goodday("virat","thank you")
+
