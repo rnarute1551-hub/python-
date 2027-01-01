@@ -1,0 +1,7 @@
+#string methods
+text = input("enter a string:")
+print("upper case:",text.upper())
+print("lower case:",text.lower())
+print("length:",len(text))
+print("replace:",text.replace("rohit","om"))
+print("character count:",text.count("a"))
