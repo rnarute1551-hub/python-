@@ -1,0 +1,11 @@
+#python python :string data type
+a =input("enter first name:")
+b = input("enter last name:")
+fullname = a  +  b
+print("fullname:",fullname)
+print("upper case:",fullname.upper())
+print("length:",len(fullname))
+print("data type of fullname:",type(fullname))
+
+
+
