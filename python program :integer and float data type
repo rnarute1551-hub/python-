@@ -1,0 +1,15 @@
+#python program :integer and float data type
+a = int(input("enter math mark:"))
+b = int(input("enter science mark:"))
+c = int(input("enter sst mark:"))
+print("math marks:",a)
+print("science marks :",b)
+print("sst marks:",c)
+print("total marks:",a+b+c)
+print("average marks:",a+b+c/300)
+print("Data type of a:", type(a))
+print("Data type of b:",type(b))
+print("Data type of c:", type(c))
+
+
+
